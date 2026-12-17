@@ -11,9 +11,20 @@ listing (category, size, installs, reviews, price and so on).
 | Notebook | What it does |
 |---|---|
 | [`17210_Project_Data_Cleaning.ipynb`](17210_Project_Data_Cleaning.ipynb) | Handles duplicate rows, missing values and inconsistent formats, then saves `googleplaystore_clean.csv` |
+| [`17210_Project_EDA.ipynb`](17210_Project_EDA.ipynb) | Full exploratory analysis: data quality, the target, every feature, correlations, market insights and statistical tests |
 | [`17210_Project_Training.ipynb`](17210_Project_Training.ipynb) | Trains and compares 7 regression models, each in its own section |
 
-Run the cleaning notebook first, then the training notebook.
+Run the cleaning notebook first, then the EDA and training notebooks.
+
+## Key findings from the analysis
+
+- Ratings are bunched: half of all apps are rated between 4.0 and 4.5 (mean 4.17). The distribution is
+  left-skewed, with a long tail of poorly rated apps.
+- **Engagement** (reviews ÷ installs) is the feature most strongly linked to rating (Spearman ρ = 0.38).
+- Recently updated apps rate higher (about 4.32 if updated in the last week, about 4.04 if not for 2+ years).
+- Ratings become far more consistent as review counts grow. The 271 perfect-5.0 apps have a median of just 3
+  reviews.
+- Category and free vs paid differences are statistically significant but small (category explains about 3%).
 
 ## Data cleaning
 
